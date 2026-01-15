@@ -1,0 +1,8 @@
+# 忽略Python虚拟环境目录（关键规则）
+.venv/
+.30篇/
+.七年级上易错题直播回放2025/
+.cookies.json
+.idea/
+.__pycache__/
+.chromedriver.exe
